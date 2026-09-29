@@ -1,4 +1,3 @@
-
 from langchain_chroma import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_ollama import ChatOllama
@@ -120,7 +119,7 @@ QUESTION:
 Before answering, identify the exact sentence in the context
 that answers the question.
 
-Then give ONLY the final answer in one short sentence.
+Then give ONLY the final answer in one  to two sentences.
 
 ANSWER:
 """
