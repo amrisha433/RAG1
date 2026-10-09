@@ -85,26 +85,26 @@ print(f"Query: {query}\n")
 # Balances relevance and diversity
 # ──────────────────────────────────────────────────────────────────
 
-print("\n=== METHOD 3: Maximum Marginal Relevance (MMR) ===")
+# print("\n=== METHOD 3: Maximum Marginal Relevance (MMR) ===")
 
-retriever = db.as_retriever(
-    search_type="mmr",
-    search_kwargs={
-        "k": 3,
-        "fetch_k": 10,
-        "lambda_mult": 0.5
-    }
-)
+# retriever = db.as_retriever(
+#     search_type="mmr",
+#     search_kwargs={
+#         "k": 3,
+#         "fetch_k": 10,
+#         "lambda_mult": 0.5
+#     }
+# )
 
-docs = retriever.invoke(query)
+# docs = retriever.invoke(query)
 
-print(f"Retrieved {len(docs)} documents:\n")
+# print(f"Retrieved {len(docs)} documents:\n")
 
-for i, doc in enumerate(docs, 1):
-    print(f"Document {i}:")
-    print(f"{doc.page_content}\n")
+# for i, doc in enumerate(docs, 1):
+#     print(f"Document {i}:")
+#     print(f"{doc.page_content}\n")
 
-print("=" * 60)
+# print("=" * 60)
 
 print("Done! Try different queries or parameters.")
 
